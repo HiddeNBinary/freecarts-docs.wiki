@@ -3,13 +3,13 @@
 Welcome to the FreeCarts documentation! FreeCarts is a comprehensive Minecraft plugin that transforms minecarts into fully customizable vehicles with fuel systems, ownership, upgrades, and more.
 
 ## Quick Links
-- [Installation Guide](Installation Guide)
+- [Installation](https://github.com/HiddeNBinary/freecarts-docs/wiki/Installation-Guide)
 - [Commands](Commands)
 - [Permissions](Permissions)
 - [Features](Features)
-- [Fuel Station Model Guide](Fuel Station Models Guide)
-- [Garage Setup Guide](Garage Setup Guide)
-- [Cart Custom Model Guide](Cart Custom Model Guide)
+- [Fuel Station Model Guide](https://github.com/HiddeNBinary/freecarts-docs/wiki/Fuel-Station-Models-Guide)
+- [Garage Setup Guide](https://github.com/HiddeNBinary/freecarts-docs/wiki/Garage-setup-guide)
+- [Cart Custom Model Guide](https://github.com/HiddeNBinary/freecarts-docs/wiki/Cart-Custom-Model-Guide)
 
 ## What is FreeCarts?
 
