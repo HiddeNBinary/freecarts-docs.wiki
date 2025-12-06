@@ -3,11 +3,13 @@
 Welcome to the FreeCarts documentation! FreeCarts is a comprehensive Minecraft plugin that transforms minecarts into fully customizable vehicles with fuel systems, ownership, upgrades, and more.
 
 ## Quick Links
-- [Installation](Installation)
+- [Installation](Installation Guide)
 - [Commands](Commands)
 - [Permissions](Permissions)
-- [Configuration](Configuration)
 - [Features](Features)
+- [Fuel Station Model Guide](Fuel Station Models Guide)
+- [Garage Setup Guide](Garage Setup Guide)
+- [Cart Custom Model Guide](Cart Custom Model Guide)
 
 ## What is FreeCarts?
 
